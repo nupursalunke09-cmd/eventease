@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #F7F3EC;
+    color: #0B1B34;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-gradient px-6 py-3 text-sm font-semibold tracking-wide text-navy-950 shadow-gold transition-all duration-300 hover:brightness-105 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy-900 px-6 py-3 text-sm font-semibold tracking-wide text-ivory-50 shadow-luxury transition-all duration-300 hover:bg-navy-800 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-500/70 bg-transparent px-6 py-3 text-sm font-semibold tracking-wide text-gold-300 transition-all duration-300 hover:bg-gold-500 hover:text-navy-950;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-navy-900/20 bg-white px-6 py-3 text-sm font-semibold tracking-wide text-navy-900 transition-all duration-300 hover:border-gold-500 hover:text-navy-950;
+  }
+
+  .luxury-card {
+    @apply rounded-2xl border border-ivory-300/80 bg-white shadow-luxury transition-all duration-300;
+  }
+
+  .luxury-input {
+    @apply w-full rounded-xl border border-ivory-300 bg-white px-4 py-3 text-sm text-navy-900 placeholder:text-navy-900/40 outline-none transition-all duration-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20;
+  }
+
+  .luxury-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-[0.14em] text-navy-700;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-gold-600;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFE7DA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A45C;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B08B40;
+}
